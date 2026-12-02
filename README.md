@@ -9,7 +9,7 @@ I'm a software engineer and independent researcher, studying for my BS in Comput
 
 I like problems where the standard answer turns out to be wrong. Most of my work checks a common method against real data, and I publish the code, the data and the cases where it fails. Each project below starts with the one thing it adds that wasn't there before.
 
-[Portfolio](https://arsalankaleem.github.io/portfolio/) · [ORCID](https://orcid.org/0009-0002-9054-6965) · [Hugging Face](https://huggingface.co/ArsalanKaleem) · [LinkedIn](https://linkedin.com/in/arsalankaleem) · [Facebook](https://www.facebook.com/share/1A62VrUQEy/) · [Email](mailto:arsalanabbasi.here@gmail.com)
+[Portfolio](https://arsalankaleem.github.io/portfolio/) · [ORCID](https://orcid.org/0009-0002-9054-6965) · [Hugging Face](https://huggingface.co/ArsalanKaleem) · [LinkedIn](https://linkedin.com/in/arsalankaleem) · [Email](mailto:arsalanabbasi.here@gmail.com)
 
 ---
 
@@ -26,7 +26,7 @@ I like problems where the standard answer turns out to be wrong. Most of my work
 
 - [**LAFZ**](https://github.com/ArsalanKaleem/LAFZ): extends an open LLM's vocabulary after training. Urdu and Sindhi text needs 47–49% fewer tokens and generation runs about 1.9× faster.
 - [**MorphoTok-SD-UR**](https://github.com/ArsalanKaleem/MorphoTok-SD-UR): a preregistered study of morphology-aware tokenization with gold data from native Sindhi speakers. It is also the home of [**SindhiNorm**](https://pypi.org/project/sindhinorm/), a spelling normalizer for Sindhi checked against native speakers (`pip install sindhinorm`).
-- [**Sindhi-Jev**](https://github.com/ArsalanKaleem/sindhi-JEV): a 7M-parameter checker that compares Sindhi OCR text with the scan and flags, letter by letter, where the dots are wrong. It runs on a CPU. [Live demo](https://huggingface.co/spaces/ArsalanKaleem/sindhijev) · `pip install sindhijev`
+- [**Sindhi-Jev**](https://github.com/ArsalanKaleem/sindhi-JEV): a 7M-parameter checker that compares Sindhi OCR text with the scan and flags, letter by letter, where the dots are wrong. It runs on a CPU. [Live demo](https://huggingface.co/spaces/ArsalanKaleem/sindhijev) · [Zenodo](https://doi.org/10.5281/zenodo.24544095) · `pip install sindhijev`
 
 **Geospatial accessibility in Sindh**
 
