@@ -9,7 +9,7 @@ I'm a software engineer and independent researcher, studying for my BS in Comput
 
 I like problems where the standard answer turns out to be wrong. Most of my work checks a common method against real data, and I publish the code, the data and the cases where it fails. Each project below starts with the one thing it adds that wasn't there before.
 
-[Portfolio](https://arsalankaleem.github.io/portfolio/) · [ORCID](https://orcid.org/0009-0002-9054-6965) · [Hugging Face](https://huggingface.co/ArsalanKaleem) · [LinkedIn](https://linkedin.com/in/arsalankaleem) · [Email](mailto:arsalanabbasi.here@gmail.com)
+[Portfolio](https://arsalankaleem.github.io/portfolio/) · [ORCID](https://orcid.org/0009-0002-9054-6965) · [Hugging Face](https://huggingface.co/ArsalanKaleem) · [LinkedIn](https://linkedin.com/in/arsalankaleem) · [Facebook](https://www.facebook.com/share/1A62VrUQEy/) · [Email](mailto:arsalanabbasi.here@gmail.com)
 
 ---
 
@@ -26,7 +26,7 @@ I like problems where the standard answer turns out to be wrong. Most of my work
 
 - [**LAFZ**](https://github.com/ArsalanKaleem/LAFZ): extends an open LLM's vocabulary after training. Urdu and Sindhi text needs 47–49% fewer tokens and generation runs about 1.9× faster.
 - [**MorphoTok-SD-UR**](https://github.com/ArsalanKaleem/MorphoTok-SD-UR): a preregistered study of morphology-aware tokenization with gold data from native Sindhi speakers. It is also the home of [**SindhiNorm**](https://pypi.org/project/sindhinorm/), a spelling normalizer for Sindhi checked against native speakers (`pip install sindhinorm`).
-- [**sindhi-JEV**](https://github.com/ArsalanKaleem/sindhi-JEV): a 7M-parameter checker that flags wrong Sindhi OCR output and marks where the error is.
+- [**Sindhi-Jev**](https://github.com/ArsalanKaleem/sindhi-JEV): a 7M-parameter checker that compares Sindhi OCR text with the scan and flags, letter by letter, where the dots are wrong. It runs on a CPU. [Live demo](https://huggingface.co/spaces/ArsalanKaleem/sindhijev) · `pip install sindhijev`
 
 **Geospatial accessibility in Sindh**
 
@@ -39,6 +39,7 @@ I like problems where the standard answer turns out to be wrong. Most of my work
 
 - **Kaleem, A.**, Soomro, S., Jan, U., Haseja, S. (2026). *Estimating village-level drinking-water accessibility in Sindh, Pakistan, from open geospatial data: why annual rainfall inverts the ranking.* International Journal of Advanced Research. [doi:10.5281/zenodo.24134151](https://doi.org/10.5281/zenodo.24134151)
 - **Kaleem, A.** (2026). *What open geospatial data can and cannot tell us about geographic access to rural public primary care.* International Journal of Advanced Research, 3(5), 1606–1624. [doi:10.5281/zenodo.22828857](https://doi.org/10.5281/zenodo.22828857)
+- **Kaleem, A.** (2026). *Better morphological segmentation does not give a better language model: a preregistered study of tokenization for Sindhi and Urdu.* Preprint. [doi:10.20944/preprints202612.0132.v1](https://doi.org/10.20944/preprints202612.0132.v1)
 - **Kaleem, A.** (2026). *Synthetic-trained guards fail on real LLM agents: step-level evidence from tool-use and coding-agent prompt injection.* Preprint. [doi:10.20944/preprints202611.0859.v1](https://doi.org/10.20944/preprints202611.0859.v1)
 - **Kaleem, A.** (2026). *Post-hoc vocabulary extension for low-resource languages: gains beyond fine-tuning, a pre-tokenizer limit, and effects on degenerate generation.* Preprint. [doi:10.20944/preprints202610.2314.v1](https://doi.org/10.20944/preprints202610.2314.v1)
 - **Kaleem, A.** (2026). *Seasonally decoupled recovery of flooded cropland after the 2022 Sindh floods: a matched-counterfactual satellite assessment.* Preprint. [doi:10.20944/preprints202610.1600.v1](https://doi.org/10.20944/preprints202610.1600.v1)
@@ -47,10 +48,13 @@ I like problems where the standard answer turns out to be wrong. Most of my work
 
 | Resource | Type | Link |
 | --- | --- | --- |
+| Sindhi-Jev demo | Space · Hugging Face | [huggingface.co/spaces/ArsalanKaleem/sindhijev](https://huggingface.co/spaces/ArsalanKaleem/sindhijev) |
 | swe-inject-steps | Dataset · Hugging Face | [huggingface.co/datasets/ArsalanKaleem/swe-inject-steps](https://huggingface.co/datasets/ArsalanKaleem/swe-inject-steps) |
-| Sindh Water Access Index (SWAI) | Software and data · Zenodo | [10.5281/zenodo.21422759](https://doi.org/10.5281/zenodo.21422759) |
+| sindhijev | Python package · PyPI | [pypi.org/project/sindhijev](https://pypi.org/project/sindhijev/) |
 | sindhinorm | Python package · PyPI | [pypi.org/project/sindhinorm](https://pypi.org/project/sindhinorm/) |
+| Sindhi-Jev | Software · Zenodo | [10.5281/zenodo.24544095](https://doi.org/10.5281/zenodo.24544095) |
 | SindhiNorm / MorphoTok-SD-UR | Software · Zenodo | [10.5281/zenodo.24093293](https://doi.org/10.5281/zenodo.24093293) |
+| Sindh Water Access Index (SWAI) | Software and data · Zenodo | [10.5281/zenodo.21422759](https://doi.org/10.5281/zenodo.21422759) |
 
 ## Engineering
 
