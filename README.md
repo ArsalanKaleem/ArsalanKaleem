@@ -19,7 +19,7 @@ I like problems where the standard answer turns out to be wrong. Most of my work
 
 - [**TraceWarden**](https://github.com/ArsalanKaleem/tracewarden): a firewall that scores each tool call an LLM agent proposes *before it runs*, points to the tool output the prompt injection came from, and keeps false alarms within a set budget using conformal calibration.
 - [**swe-inject**](https://github.com/ArsalanKaleem/swe-inject): a benchmark that labels prompt injection against coding agents at the level of individual steps. I used it to show that guards trained on synthetic data fail on real agents.
-- [**unlearning-audit**](https://github.com/ArsalanKaleem/unlearning-audit): a preregistered audit of LLM unlearning that compares against a set of facts the model was never taught, so "forgotten" can be measured against "never known".
+- [**unlearning-audit**](https://github.com/ArsalanKaleem/unlearning-audit): a preregistered audit of LLM unlearning that compares against a set of facts the model was never taught, so "forgotten" can be measured against "never known". Its follow-up, [**robust-unlearning**](https://github.com/ArsalanKaleem/robust-unlearning), shows that matching the never-taught level is still not forgetting.
 - [**debiasability-curve**](https://github.com/ArsalanKaleem/debiasability-curve): varies how strong a spurious correlation is to test whether trimming sparse-autoencoder features actually removes a concept.
 
 **Low-resource NLP (Sindhi and Urdu)**
@@ -37,8 +37,9 @@ I like problems where the standard answer turns out to be wrong. Most of my work
 
 ## Publications
 
+- **Kaleem, A.** (2026). *Matching the never-taught level is not forgetting: retain-only fine-tuning exposes calibrated unlearning.* arXiv preprint. [arXiv:2612.09572](https://arxiv.org/abs/2612.09572)
 - **Kaleem, A.** (2026). *Compared to what? Calibrating machine-unlearning diagnostics with present, absent and suppressed anchors.* arXiv preprint. [arXiv:2611.29285](https://arxiv.org/abs/2611.29285)
-- **Kaleem, A.**, Soomro, S., Jan, U., Haseja, S. (2026). *Estimating village-level drinking-water accessibility in Sindh, Pakistan, from open geospatial data: why annual rainfall inverts the ranking.* International Journal of Advanced Research. [doi:10.5281/zenodo.24134151](https://doi.org/10.5281/zenodo.24134151)
+- **Kaleem, A.**, Soomro, S., Jan, U., Haseja, S. (2026). *Estimating drinking-water access at the village level in Sindh, Pakistan, using open geospatial data: why annual rainfall changes the rankings.* International Journal of Advanced Research, 3(7), 1068–1082. [doi:10.5281/zenodo.24134151](https://doi.org/10.5281/zenodo.24134151)
 - **Kaleem, A.** (2026). *What open geospatial data can and cannot tell us about geographic access to rural public primary care.* International Journal of Advanced Research, 3(5), 1606–1624. [doi:10.5281/zenodo.22828857](https://doi.org/10.5281/zenodo.22828857)
 - **Kaleem, A.** (2026). *Better morphological segmentation does not give a better language model: a preregistered study of tokenization for Sindhi and Urdu.* Preprint. [doi:10.20944/preprints202612.0132.v1](https://doi.org/10.20944/preprints202612.0132.v1)
 - **Kaleem, A.** (2026). *Synthetic-trained guards fail on real LLM agents: step-level evidence from tool-use and coding-agent prompt injection.* Preprint. [doi:10.20944/preprints202611.0859.v1](https://doi.org/10.20944/preprints202611.0859.v1)
@@ -55,6 +56,7 @@ I like problems where the standard answer turns out to be wrong. Most of my work
 | Sindhi Morphology Gold | Dataset · Hugging Face | [huggingface.co/datasets/ArsalanKaleem/sindhi-morph-gold](https://huggingface.co/datasets/ArsalanKaleem/sindhi-morph-gold) |
 | AgentDojo-Steps | Dataset · Hugging Face | [huggingface.co/datasets/ArsalanKaleem/agentdojo-steps](https://huggingface.co/datasets/ArsalanKaleem/agentdojo-steps) |
 | swe-inject-steps | Dataset · Hugging Face | [huggingface.co/datasets/ArsalanKaleem/swe-inject-steps](https://huggingface.co/datasets/ArsalanKaleem/swe-inject-steps) |
+| GPT-2 never-taught injected | Model · Hugging Face | [huggingface.co/ArsalanKaleem/gpt2-never-taught-injected](https://huggingface.co/ArsalanKaleem/gpt2-never-taught-injected) |
 | Never-Taught Facts | Dataset · Hugging Face | [huggingface.co/datasets/ArsalanKaleem/never-taught-facts](https://huggingface.co/datasets/ArsalanKaleem/never-taught-facts) |
 | Sindh 2022 Flood Cropland Recovery | Dataset · Kaggle | [kaggle.com/datasets/arsalankaleem/sindh-2022-flood-cropland-recovery](https://www.kaggle.com/datasets/arsalankaleem/sindh-2022-flood-cropland-recovery) |
 | Sindh Water Access Index (SWAI) | Dataset · Kaggle | [kaggle.com/datasets/arsalankaleem/sindh-water-access-index-swai](https://www.kaggle.com/datasets/arsalankaleem/sindh-water-access-index-swai) |
