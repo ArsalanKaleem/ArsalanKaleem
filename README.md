@@ -25,7 +25,7 @@ I like problems where the standard answer turns out to be wrong. Most of my work
 **Low-resource NLP (Sindhi and Urdu)**
 
 - [**LAFZ**](https://github.com/ArsalanKaleem/LAFZ): extends an open LLM's vocabulary after training. Urdu and Sindhi text needs 47–49% fewer tokens and generation runs about 1.9× faster.
-- [**MorphoTok-SD-UR**](https://github.com/ArsalanKaleem/MorphoTok-SD-UR): a preregistered study of morphology-aware tokenization with gold data from native Sindhi speakers. It is also the home of [**SindhiNorm**](https://pypi.org/project/sindhinorm/), a spelling normalizer for Sindhi checked against native speakers (`pip install sindhinorm`).
+- [**MorphoTok-SD-UR**](https://github.com/ArsalanKaleem/MorphoTok-SD-UR): a preregistered study of morphology-aware tokenization with gold data from native Sindhi speakers. It is also the home of [**SindhiNorm**](https://pypi.org/project/sindhinorm/), a spelling normalizer for Sindhi checked against native speakers. [Try it](https://huggingface.co/spaces/ArsalanKaleem/sindhinorm) · `pip install sindhinorm`
 - [**Sindhi-Jev**](https://github.com/ArsalanKaleem/sindhi-JEV): a 7M-parameter checker that compares Sindhi OCR text with the scan and flags, letter by letter, where the dots are wrong. It runs on a CPU. [Live demo](https://huggingface.co/spaces/ArsalanKaleem/sindhijev) · [Zenodo](https://doi.org/10.5281/zenodo.24544095) · `pip install sindhijev`
 
 **Geospatial accessibility in Sindh**
@@ -51,6 +51,7 @@ I like problems where the standard answer turns out to be wrong. Most of my work
 | --- | --- | --- |
 | Sindhi-Jev v2 | Model · Hugging Face | [huggingface.co/ArsalanKaleem/sindhijev](https://huggingface.co/ArsalanKaleem/sindhijev) |
 | Sindhi-Jev demo | Space · Hugging Face | [huggingface.co/spaces/ArsalanKaleem/sindhijev](https://huggingface.co/spaces/ArsalanKaleem/sindhijev) |
+| SindhiNorm demo | Space · Hugging Face | [huggingface.co/spaces/ArsalanKaleem/sindhinorm](https://huggingface.co/spaces/ArsalanKaleem/sindhinorm) |
 | Sindhi Morphology Gold | Dataset · Hugging Face | [huggingface.co/datasets/ArsalanKaleem/sindhi-morph-gold](https://huggingface.co/datasets/ArsalanKaleem/sindhi-morph-gold) |
 | AgentDojo-Steps | Dataset · Hugging Face | [huggingface.co/datasets/ArsalanKaleem/agentdojo-steps](https://huggingface.co/datasets/ArsalanKaleem/agentdojo-steps) |
 | swe-inject-steps | Dataset · Hugging Face | [huggingface.co/datasets/ArsalanKaleem/swe-inject-steps](https://huggingface.co/datasets/ArsalanKaleem/swe-inject-steps) |
