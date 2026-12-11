@@ -37,6 +37,7 @@ I like problems where the standard answer turns out to be wrong. Most of my work
 
 ## Publications
 
+- **Kaleem, A.** (2026). *Compared to what? Calibrating machine-unlearning diagnostics with present, absent and suppressed anchors.* arXiv preprint. [arXiv:2611.29285](https://arxiv.org/abs/2611.29285)
 - **Kaleem, A.**, Soomro, S., Jan, U., Haseja, S. (2026). *Estimating village-level drinking-water accessibility in Sindh, Pakistan, from open geospatial data: why annual rainfall inverts the ranking.* International Journal of Advanced Research. [doi:10.5281/zenodo.24134151](https://doi.org/10.5281/zenodo.24134151)
 - **Kaleem, A.** (2026). *What open geospatial data can and cannot tell us about geographic access to rural public primary care.* International Journal of Advanced Research, 3(5), 1606–1624. [doi:10.5281/zenodo.22828857](https://doi.org/10.5281/zenodo.22828857)
 - **Kaleem, A.** (2026). *Better morphological segmentation does not give a better language model: a preregistered study of tokenization for Sindhi and Urdu.* Preprint. [doi:10.20944/preprints202612.0132.v1](https://doi.org/10.20944/preprints202612.0132.v1)
@@ -48,8 +49,13 @@ I like problems where the standard answer turns out to be wrong. Most of my work
 
 | Resource | Type | Link |
 | --- | --- | --- |
+| Sindhi-Jev v2 | Model · Hugging Face | [huggingface.co/ArsalanKaleem/sindhijev](https://huggingface.co/ArsalanKaleem/sindhijev) |
 | Sindhi-Jev demo | Space · Hugging Face | [huggingface.co/spaces/ArsalanKaleem/sindhijev](https://huggingface.co/spaces/ArsalanKaleem/sindhijev) |
+| Sindhi Morphology Gold | Dataset · Hugging Face | [huggingface.co/datasets/ArsalanKaleem/sindhi-morph-gold](https://huggingface.co/datasets/ArsalanKaleem/sindhi-morph-gold) |
+| AgentDojo-Steps | Dataset · Hugging Face | [huggingface.co/datasets/ArsalanKaleem/agentdojo-steps](https://huggingface.co/datasets/ArsalanKaleem/agentdojo-steps) |
 | swe-inject-steps | Dataset · Hugging Face | [huggingface.co/datasets/ArsalanKaleem/swe-inject-steps](https://huggingface.co/datasets/ArsalanKaleem/swe-inject-steps) |
+| Never-Taught Facts | Dataset · Hugging Face | [huggingface.co/datasets/ArsalanKaleem/never-taught-facts](https://huggingface.co/datasets/ArsalanKaleem/never-taught-facts) |
+| Sindh 2022 Flood Cropland Recovery | Dataset · Kaggle | [kaggle.com/datasets/arsalankaleem/sindh-2022-flood-cropland-recovery](https://www.kaggle.com/datasets/arsalankaleem/sindh-2022-flood-cropland-recovery) |
 | Sindh Water Access Index (SWAI) | Dataset · Kaggle | [kaggle.com/datasets/arsalankaleem/sindh-water-access-index-swai](https://www.kaggle.com/datasets/arsalankaleem/sindh-water-access-index-swai) |
 | Rural Healthcare Accessibility (RHAI) | Dataset · Kaggle | [kaggle.com/datasets/arsalankaleem/sindh-rural-healthcare-accessibility-rhai](https://www.kaggle.com/datasets/arsalankaleem/sindh-rural-healthcare-accessibility-rhai) |
 | sindhijev | Python package · PyPI | [pypi.org/project/sindhijev](https://pypi.org/project/sindhijev/) |
