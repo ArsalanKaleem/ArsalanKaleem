@@ -50,6 +50,8 @@ I like problems where the standard answer turns out to be wrong. Most of my work
 | --- | --- | --- |
 | Sindhi-Jev demo | Space · Hugging Face | [huggingface.co/spaces/ArsalanKaleem/sindhijev](https://huggingface.co/spaces/ArsalanKaleem/sindhijev) |
 | swe-inject-steps | Dataset · Hugging Face | [huggingface.co/datasets/ArsalanKaleem/swe-inject-steps](https://huggingface.co/datasets/ArsalanKaleem/swe-inject-steps) |
+| Sindh Water Access Index (SWAI) | Dataset · Kaggle | [kaggle.com/datasets/arsalankaleem/sindh-water-access-index-swai](https://www.kaggle.com/datasets/arsalankaleem/sindh-water-access-index-swai) |
+| Rural Healthcare Accessibility (RHAI) | Dataset · Kaggle | [kaggle.com/datasets/arsalankaleem/sindh-rural-healthcare-accessibility-rhai](https://www.kaggle.com/datasets/arsalankaleem/sindh-rural-healthcare-accessibility-rhai) |
 | sindhijev | Python package · PyPI | [pypi.org/project/sindhijev](https://pypi.org/project/sindhijev/) |
 | sindhinorm | Python package · PyPI | [pypi.org/project/sindhinorm](https://pypi.org/project/sindhinorm/) |
 | Sindhi-Jev | Software · Zenodo | [10.5281/zenodo.24544095](https://doi.org/10.5281/zenodo.24544095) |
