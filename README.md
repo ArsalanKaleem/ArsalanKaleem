@@ -53,11 +53,11 @@ I like problems where the standard answer turns out to be wrong. Most of my work
 | Sindhi-Jev v2 | Model · Hugging Face | [huggingface.co/ArsalanKaleem/sindhijev](https://huggingface.co/ArsalanKaleem/sindhijev) |
 | Sindhi-Jev demo | Space · Hugging Face | [huggingface.co/spaces/ArsalanKaleem/sindhijev](https://huggingface.co/spaces/ArsalanKaleem/sindhijev) |
 | SindhiNorm demo | Space · Hugging Face | [huggingface.co/spaces/ArsalanKaleem/sindhinorm](https://huggingface.co/spaces/ArsalanKaleem/sindhinorm) |
-| Sindhi Morphology Gold | Dataset · Hugging Face | [huggingface.co/datasets/ArsalanKaleem/sindhi-morph-gold](https://huggingface.co/datasets/ArsalanKaleem/sindhi-morph-gold) |
-| AgentDojo-Steps | Dataset · Hugging Face | [huggingface.co/datasets/ArsalanKaleem/agentdojo-steps](https://huggingface.co/datasets/ArsalanKaleem/agentdojo-steps) |
-| swe-inject-steps | Dataset · Hugging Face | [huggingface.co/datasets/ArsalanKaleem/swe-inject-steps](https://huggingface.co/datasets/ArsalanKaleem/swe-inject-steps) |
+| Sindhi Morphology Gold | Dataset · Hugging Face, Kaggle | [Hugging Face](https://huggingface.co/datasets/ArsalanKaleem/sindhi-morph-gold) · [Kaggle](https://www.kaggle.com/datasets/arsalankaleem/sindhi-morphology-gold) |
+| AgentDojo-Steps | Dataset · Hugging Face, Kaggle | [Hugging Face](https://huggingface.co/datasets/ArsalanKaleem/agentdojo-steps) · [Kaggle](https://www.kaggle.com/datasets/arsalankaleem/agentdojo-steps) |
+| swe-inject-steps | Dataset · Hugging Face, Kaggle | [Hugging Face](https://huggingface.co/datasets/ArsalanKaleem/swe-inject-steps) · [Kaggle](https://www.kaggle.com/datasets/arsalankaleem/swe-inject-steps) |
 | GPT-2 never-taught injected | Model · Hugging Face | [huggingface.co/ArsalanKaleem/gpt2-never-taught-injected](https://huggingface.co/ArsalanKaleem/gpt2-never-taught-injected) |
-| Never-Taught Facts | Dataset · Hugging Face | [huggingface.co/datasets/ArsalanKaleem/never-taught-facts](https://huggingface.co/datasets/ArsalanKaleem/never-taught-facts) |
+| Never-Taught Facts | Dataset · Hugging Face, Kaggle | [Hugging Face](https://huggingface.co/datasets/ArsalanKaleem/never-taught-facts) · [Kaggle](https://www.kaggle.com/datasets/arsalankaleem/never-taught-facts) |
 | Sindh 2022 Flood Cropland Recovery | Dataset · Kaggle | [kaggle.com/datasets/arsalankaleem/sindh-2022-flood-cropland-recovery](https://www.kaggle.com/datasets/arsalankaleem/sindh-2022-flood-cropland-recovery) |
 | Sindh Water Access Index (SWAI) | Dataset · Kaggle | [kaggle.com/datasets/arsalankaleem/sindh-water-access-index-swai](https://www.kaggle.com/datasets/arsalankaleem/sindh-water-access-index-swai) |
 | Rural Healthcare Accessibility (RHAI) | Dataset · Kaggle | [kaggle.com/datasets/arsalankaleem/sindh-rural-healthcare-accessibility-rhai](https://www.kaggle.com/datasets/arsalankaleem/sindh-rural-healthcare-accessibility-rhai) |
